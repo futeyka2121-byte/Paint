@@ -59,7 +59,7 @@ class App:
 
     def set_cur_pos(self, event):
         self.cur_x = event.x
-        self_cur_y = event.y
+        self.cur_y = event.y
 
     
 
